@@ -138,6 +138,7 @@
     .cm-turn { display: grid; grid-template-columns: auto 1fr; gap: 0.15rem 0.6rem; padding: 0.55rem 0.5rem;
       border-radius: var(--radius); margin: 0 -0.5rem; scroll-margin: 7rem 0 9rem; }
     .cm-turn.playing { background: var(--playing); }
+    .cm-turn[data-k] { cursor: pointer; }   /* 대사를 누르면 그 대사로 간다 */
     .cm-who { grid-row: 1 / span 2; display: flex; flex-direction: column; align-items: center; gap: 0.3rem; padding-top: 0.1rem; }
     .cm-chip { font-size: 0.68rem; font-weight: 600; padding: 0.1rem 0.45rem; border-radius: 999px; white-space: nowrap;
       border: 1px solid transparent; }
@@ -810,7 +811,7 @@
      "why": "eat and live는 원문의 평소처럼 먹고 지내라는 뜻을 자연스럽게 전달하지 못한다"
     }
    ],
-   "audio": "audio/comm/2026-12-07-blood-test-results.mp3",
+   "audio": "audio/comm/2026-12-07-blood-test-results.mp3?v=16d85c319e",
    "duration": 177.61,
    "engine": "Fish Audio Drama 3",
    "voice": "Mac · Sanch",
@@ -18074,6 +18075,6 @@
 </script>
   <!-- COMM-DATA:END -->
 
-  <script src="../assets/comm.js?v=da6d8015dd"></script>
+  <script src="../assets/comm.js?v=a92629752b"></script>
 </body>
 </html>
