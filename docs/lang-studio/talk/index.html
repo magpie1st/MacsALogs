@@ -277,6 +277,176 @@
 {
  "episodes": [
   {
+   "id": "2026-12-09-coffee-order",
+   "date": "2026-12-09",
+   "title_ko": "동료들과 커피 주문하기",
+   "title_en": "Ordering Coffee for the Group",
+   "summary": "Man1이 Mac에게 커피를 뭘 마실지 묻는다. Mac은 같이 있는 두 사람 몫도 주문해도 되는지 확인한 뒤 아이스라떼 두 잔을 주문하고, Man1은 라떼 두 잔과 아메리카노 한 잔을 확인한다.",
+   "note": "약 40초짜리 짧은 통화 녹음이다. 화자는 내용으로 추정했다(Man1이 Mac을 높여 부름). 전사가 같은 말을 되풀이하거나 뭉개진 곳(「아이스라떼 두 잔」 반복, 주문을 고치는 대목, 끝 세 턴)은 뜻이 통하게만 정리하고 conf low로 표시했다. 뺀 개인정보는 없다.",
+   "speakers": [
+    {
+     "id": "Mac",
+     "ko": "Mac",
+     "en": "Mac"
+    },
+    {
+     "id": "Man1",
+     "ko": "Man1",
+     "en": "Man1"
+    }
+   ],
+   "scenes": [
+    {
+     "id": "s1",
+     "title_ko": "커피 주문 받기",
+     "title_en": "Taking the coffee order",
+     "turns": [
+      {
+       "sp": "Man1",
+       "en": "Yes, what would you like for coffee?",
+       "ko": "네, 팀장님. 저기, 커피 뭐 드실래요?",
+       "start": 0.6,
+       "end": 2.49
+      },
+      {
+       "sp": "Mac",
+       "en": "Oh, coffee? Can I order for these two people here as well?",
+       "ko": "아, 커피? 여기 있는 두 분 것도 같이 주문해도 돼요?",
+       "start": 2.99,
+       "end": 6.73
+      },
+      {
+       "sp": "Man1",
+       "en": "Yeah, of course. What'll it be?",
+       "ko": "네, 네, 그럼요. 뭘로 하실래요?",
+       "low": true,
+       "start": 7.23,
+       "end": 9.4
+      },
+      {
+       "sp": "Mac",
+       "en": "One iced latte... no, make it two.",
+       "ko": "아이스라떼 한 잔... 아니, 두 잔이요.",
+       "low": true,
+       "start": 9.9,
+       "end": 13.31
+      },
+      {
+       "sp": "Man1",
+       "en": "Got it.",
+       "ko": "알겠습니다.",
+       "start": 13.81,
+       "end": 14.61
+      },
+      {
+       "sp": "Mac",
+       "en": "Thanks.",
+       "ko": "감사합니다.",
+       "start": 15.11,
+       "end": 16.16
+      },
+      {
+       "sp": "Man1",
+       "en": "Two lattes and one americano. Got it.",
+       "ko": "라떼 두 개, 아메리카노 한 잔. 알겠습니다.",
+       "low": true,
+       "start": 16.66,
+       "end": 19.68
+      },
+      {
+       "sp": "Man1",
+       "en": "And the lattes are iced.",
+       "ko": "라떼는 아이스로요.",
+       "low": true,
+       "start": 20.18,
+       "end": 22.27
+      },
+      {
+       "sp": "Mac",
+       "en": "Yep.",
+       "ko": "네.",
+       "low": true,
+       "start": 22.77,
+       "end": 23.41
+      }
+     ],
+     "expressions": [
+      {
+       "ko": "커피 뭐 드실래요?",
+       "en": "What would you like for coffee?",
+       "note": "주문을 받으며 가볍게 물을 때",
+       "turn": 0
+      },
+      {
+       "ko": "두 분 것도 같이 주문해도 돼요?",
+       "en": "Can I order for these two as well?",
+       "note": "다른 사람 몫을 추가해도 되는지 허락을 구할 때",
+       "turn": 1
+      },
+      {
+       "ko": "뭘로 하실래요?",
+       "en": "What'll it be?",
+       "note": "주문을 받는 사람이 고르라고 할 때",
+       "turn": 2
+      },
+      {
+       "ko": "아니, 두 잔이요.",
+       "en": "No, make it two.",
+       "note": "말하다가 수량을 바로잡을 때",
+       "turn": 3
+      },
+      {
+       "ko": "알겠습니다.",
+       "en": "Got it.",
+       "note": "주문을 받았다는 짧은 대답",
+       "turn": 4
+      }
+     ]
+    }
+   ],
+   "cautions": [
+    {
+     "ko": "뭐 드실래요?",
+     "literal": "What will you eat?",
+     "use": "What are you having?",
+     "why": "마시는 것에도 eat 을 쓰면 어색하다. have 가 먹고 마시는 것을 두루 받는다"
+    },
+    {
+     "ko": "더 주문해도 돼요?",
+     "literal": "Can I order more?",
+     "use": "Can I order for these two as well?",
+     "why": "more는 추가 주문이라는 뜻으로 자연스럽지만, 누구 몫인지 밝히려면 for these two를 덧붙일 수 있다."
+    },
+    {
+     "ko": "뭘로 하실래요?",
+     "literal": "With what will you do?",
+     "use": "What'll it be?",
+     "why": "주문받을 때 쓰는 관용 표현이라 직역하면 뜻이 통하지 않는다"
+    },
+    {
+     "ko": "알겠습니다",
+     "literal": "I understood.",
+     "use": "Got it. · Sure thing.",
+     "why": "I understood는 과거에 이해했다는 뜻으로 들릴 수 있다. 주문을 받을 때는 Got it처럼 짧게 답한다."
+    },
+    {
+     "ko": "라떼 두 개",
+     "literal": "two latte",
+     "use": "two lattes",
+     "why": "영어에서 라떼 두 잔을 말할 때는 latte를 복수형 lattes로 쓴다."
+    }
+   ],
+   "audio": "audio/comm/2026-12-09-coffee-order.mp3?v=79db1ea136",
+   "duration": 24.21,
+   "engine": "Fish Audio Drama 3",
+   "voice": "Mac · Man1",
+   "voices": {
+    "Mac": "Mac",
+    "Man1": "Man1"
+   },
+   "no": 38
+  },
+  {
    "id": "2026-12-09-weekly-report-call",
    "date": "2026-12-09",
    "title_ko": "자리를 비운 날, 사무실 소식 묻기",
@@ -18623,7 +18793,7 @@
    "no": 1
   }
  ],
- "last_no": 37
+ "last_no": 38
 }
 </script>
   <!-- COMM-DATA:END -->
