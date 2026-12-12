@@ -277,6 +277,326 @@
 {
  "episodes": [
   {
+   "id": "2026-12-12-heading-home",
+   "date": "2026-12-12",
+   "title_ko": "나도 집에 가는 길이야",
+   "title_en": "On My Way Home Too",
+   "summary": "각자 집으로 돌아가는 길에 통화한다. 서로 어디쯤인지 묻고, 다시 걷기에는 춥다는 이야기를 나눈 뒤 내일 일정을 확인하며 통화를 끝낸다.",
+   "note": "50초짜리 짧은 통화다. 누가 어떤 말을 했는지 전사에서 갈리지 않는 대목이 있어 해당 턴은 conf low 로 표시했다. 뺀 내용은 없다.",
+   "speakers": [
+    {
+     "id": "Mac",
+     "ko": "Mac",
+     "en": "Mac"
+    },
+    {
+     "id": "Woman1",
+     "ko": "Woman1",
+     "en": "Woman1"
+    }
+   ],
+   "scenes": [
+    {
+     "id": "s1",
+     "title_ko": "지금 어디야? 나도 집에 가는 길인데",
+     "title_en": "Where are you right now?",
+     "turns": [
+      {
+       "sp": "Mac",
+       "en": "Hello?",
+       "ko": "여보세요?",
+       "start": 0.6,
+       "end": 1.31
+      },
+      {
+       "sp": "Woman1",
+       "en": "Hey.",
+       "ko": "네.",
+       "start": 1.81,
+       "end": 2.44
+      },
+      {
+       "sp": "Mac",
+       "en": "Wait, you're already out? By yourself?",
+       "ko": "벌써 밖에 나왔어? 혼자서?",
+       "low": true,
+       "start": 2.94,
+       "end": 6.36
+      },
+      {
+       "sp": "Woman1",
+       "en": "Oh, I'm just heading back from a run.",
+       "ko": "아, 뛰고 돌아가는 길인데요?",
+       "low": true,
+       "start": 6.86,
+       "end": 8.89
+      },
+      {
+       "sp": "Mac",
+       "en": "Oh, yeah? I'm on my way home from practice.",
+       "ko": "아, 그래? 난 연습장 갔다가 이제 집에 들어가는 길인데.",
+       "start": 9.39,
+       "end": 12.35
+      },
+      {
+       "sp": "Woman1",
+       "en": "I'm heading home too.",
+       "ko": "나도 집에 들어가는 길이야.",
+       "low": true,
+       "start": 12.85,
+       "end": 14.15
+      },
+      {
+       "sp": "Mac",
+       "en": "So you're just going straight home?",
+       "ko": "그냥 들어가려고?",
+       "low": true,
+       "start": 14.65,
+       "end": 16.33
+      },
+      {
+       "sp": "Mac",
+       "en": "Oh, so you didn't have to head home?",
+       "ko": "들어가야 되는 게 아니었구나?",
+       "low": true,
+       "start": 16.83,
+       "end": 18.73
+      },
+      {
+       "sp": "Mac",
+       "en": "Okay, okay.",
+       "ko": "알았어, 알았어.",
+       "low": true,
+       "start": 19.23,
+       "end": 20.37
+      },
+      {
+       "sp": "Woman1",
+       "en": "Where are you, anyway?",
+       "ko": "어딘데요?",
+       "start": 20.87,
+       "end": 22.44
+      },
+      {
+       "sp": "Mac",
+       "en": "Me? I'm right outside.",
+       "ko": "나? 나 지금 바로 앞에.",
+       "start": 22.94,
+       "end": 25.15
+      },
+      {
+       "sp": "Woman1",
+       "en": "Right outside where?",
+       "ko": "어디 바로 앞에?",
+       "start": 25.65,
+       "end": 27.26
+      },
+      {
+       "sp": "Mac",
+       "en": "I'm almost back at my apartment building now.",
+       "ko": "우리 아파트 거의 다 왔지, 이제.",
+       "start": 27.76,
+       "end": 30.06
+      }
+     ],
+     "expressions": [
+      {
+       "ko": "뛰고 돌아가는 길이야",
+       "en": "I'm heading back from a run",
+       "note": "달리기를 마치고 돌아가는 중이라고 할 때",
+       "turn": 3
+      },
+      {
+       "ko": "집에 가는 길이야",
+       "en": "I'm on my way home",
+       "note": "지금 이동 중이라는 가장 흔한 말",
+       "turn": 4
+      },
+      {
+       "ko": "나도 집에 가는 길이야",
+       "en": "I'm heading home too",
+       "note": "상대와 같은 처지일 때 too 로 받는다",
+       "turn": 5
+      },
+      {
+       "ko": "바로 앞이야",
+       "en": "I'm right outside",
+       "note": "건물이나 목적지 바로 밖에 있을 때",
+       "turn": 10
+      },
+      {
+       "ko": "거의 다 왔어",
+       "en": "I'm almost there",
+       "note": "목적지가 코앞일 때",
+       "turn": 12
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "title_ko": "다시 나오긴 추워서 — 내일 봐",
+     "title_en": "Too cold to go back out",
+     "turns": [
+      {
+       "sp": "Mac",
+       "en": "I don't think I can walk again now; it's too cold.",
+       "ko": "지금 다시 걸으면 나 추워서 안 될 것 같아.",
+       "low": true,
+       "start": 31.06,
+       "end": 34.15
+      },
+      {
+       "sp": "Woman1",
+       "en": "Yeah, I know.",
+       "ko": "그러니까.",
+       "start": 34.65,
+       "end": 36.18
+      },
+      {
+       "sp": "Mac",
+       "en": "No way, no way.",
+       "ko": "안 돼, 안 돼.",
+       "low": true,
+       "start": 36.68,
+       "end": 38.83
+      },
+      {
+       "sp": "Woman1",
+       "en": "Okay, see you tomorrow.",
+       "ko": "그래, 내일 봐.",
+       "low": true,
+       "start": 39.33,
+       "end": 40.87
+      },
+      {
+       "sp": "Mac",
+       "en": "Tomorrow?",
+       "ko": "내일?",
+       "low": true,
+       "start": 41.37,
+       "end": 42.11
+      },
+      {
+       "sp": "Woman1",
+       "en": "I'm free after two thirty tomorrow.",
+       "ko": "내일 2시 반 이후로는 일정 없어.",
+       "low": true,
+       "start": 42.61,
+       "end": 44.8
+      },
+      {
+       "sp": "Mac",
+       "en": "Okay, okay.",
+       "ko": "오케이, 오케이.",
+       "start": 45.3,
+       "end": 46.48
+      },
+      {
+       "sp": "Woman1",
+       "en": "Oh.",
+       "ko": "아.",
+       "low": true,
+       "start": 46.98,
+       "end": 47.98
+      },
+      {
+       "sp": "Mac",
+       "en": "Yep.",
+       "ko": "네.",
+       "low": true,
+       "start": 48.48,
+       "end": 49.16
+      }
+     ],
+     "expressions": [
+      {
+       "ko": "추워서 안 될 것 같아",
+       "en": "It's too cold for that",
+       "note": "추위 때문에 하기 어렵다고 말할 때",
+       "turn": 0
+      },
+      {
+       "ko": "그러니까 말이야",
+       "en": "Yeah, I know",
+       "note": "상대 말에 맞장구칠 때",
+       "turn": 1
+      },
+      {
+       "ko": "안 돼, 안 돼",
+       "en": "No way",
+       "note": "단호하게 손사래 칠 때",
+       "turn": 2
+      },
+      {
+       "ko": "내일 봐",
+       "en": "See you tomorrow",
+       "note": "다음 날 보기로 하며 하는 인사",
+       "turn": 3
+      },
+      {
+       "ko": "2시 반 이후로는 일정 없어",
+       "en": "I'm free after two thirty",
+       "note": "일정이 비는 시간을 말할 때",
+       "turn": 5
+      },
+      {
+       "ko": "오케이, 오케이",
+       "en": "Okay, okay",
+       "note": "알겠다는 가벼운 마무리 대답",
+       "turn": 6
+      }
+     ]
+    }
+   ],
+   "cautions": [
+    {
+     "ko": "나가다 / 밖에 나왔어?",
+     "literal": "come out",
+     "use": "you're out already? · you're out and about",
+     "why": "외출 중이라는 상태는 be out 으로 자연스럽게 표현한다"
+    },
+    {
+     "ko": "연습장",
+     "literal": "practice place",
+     "use": "practice · driving range (골프 연습장일 때)",
+     "why": "종목이 드러나지 않으면 practice라고 하고, 골프 연습장이라면 driving range라고 한다"
+    },
+    {
+     "ko": "바로 앞에",
+     "literal": "just in front",
+     "use": "right outside · right in front",
+     "why": "right outside는 건물 밖 바로 앞을 뜻하며, 정확히 어디 앞인지는 문맥에 따라 덧붙인다"
+    },
+    {
+     "ko": "추워서 안 될 것 같아",
+     "literal": "it's cold so it won't be",
+     "use": "it's too cold for that · I don't think I can; it's too cold",
+     "why": "won't be 로 옮기면 무엇이 안 된다는 건지 비어 버린다"
+    },
+    {
+     "ko": "내일 2시 반 이후로는 일정 없어",
+     "literal": "nothing after tomorrow two thirty",
+     "use": "I'm free after two thirty · nothing on my schedule after two thirty",
+     "why": "없다 의 주어가 일정인데 영어는 사람이 free 하다고 말한다"
+    },
+    {
+     "ko": "그러니까",
+     "literal": "so",
+     "use": "right · I know",
+     "why": "문장 첫머리 so 로 옮기면 결론을 말하려는 것처럼 들린다"
+    }
+   ],
+   "audio": "audio/comm/2026-12-12-heading-home.mp3?v=816a384eed",
+   "duration": 49.95,
+   "engine": "Fish Audio Drama 3",
+   "voice": "Mac · Woman1",
+   "voices": {
+    "Mac": "Mac",
+    "Woman1": "Woman1"
+   },
+   "no": 40
+  },
+  {
    "id": "2026-12-12-running-shorts",
    "date": "2026-12-12",
    "title_ko": "달릴 때 입는 반바지는 어디에?",
@@ -19246,7 +19566,7 @@
    "no": 1
   }
  ],
- "last_no": 39
+ "last_no": 40
 }
 </script>
   <!-- COMM-DATA:END -->
