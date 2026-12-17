@@ -605,11 +605,7 @@
         en.classList.toggle('shown');
         var row = en.closest('.cm-turn');
         if (en.classList.contains('shown') && row && ep.audio) playTurn(+row.dataset.k, true);
-        return;
       }
-      // 대사를 누르면 그 대사부터 이어 듣는다(2026-12-07) — 글자를 드래그해 고르는 중이면 옮기지 않는다
-      var turn = ev.target.closest('.cm-turn');
-      if (turn && ep.audio && !String(window.getSelection ? window.getSelection() : '')) playTurn(+turn.dataset.k, false);
     });
     el.app.addEventListener('toggle', function (ev) { if (ev.target.id === 'cm-hidden') hiddenOpen = ev.target.open; }, true);
     el.app.addEventListener('change', function (ev) {
