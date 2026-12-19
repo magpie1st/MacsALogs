@@ -8,13 +8,17 @@
   <meta name="description" content="OPIc 답변 스크립트를 TTS로 읽은 음원 모음. 모바일에서 바로 듣고 스크립트를 확인할 수 있습니다." />
   <title>OPIc 내 이야기 — Lang-Studio</title>
   <link rel="stylesheet" href="../../css/style.css" />
-  <link rel="stylesheet" href="../assets/ls.css?v=03f8ceb910" />
+  <link rel="stylesheet" href="../assets/ls.css?v=d77ee6115b" />
   <script src="../assets/ls.js?v=e39143f4fc"></script>
 </head>
 <body>
   <header id="ls-header" data-page="opic"></header>
 
   <main class="container">
+    <div class="opic-zip-menu">
+      <button type="button" id="opic-zip-button" disabled>전체 음원 ZIP 내려받기</button>
+      <span id="opic-zip-status" role="status" aria-live="polite"></span>
+    </div>
     <section class="opic-hero">
       <h1>OPIc 내 스토리 음원</h1>
       <p class="opic-hero-sub">
@@ -1016,6 +1020,8 @@
   </script>
   <!-- OPIC-DATA:END -->
 
-  <script src="../assets/opic.js?v=48cf9a71e7"></script>
+  <script src="../assets/fflate.js?v=c3b34f2e9f"></script>
+  <script src="../assets/opic-zip.js?v=fcf4cc14d6"></script>
+  <script src="../assets/opic.js?v=5fb5a90d6d"></script>
 </body>
 </html>

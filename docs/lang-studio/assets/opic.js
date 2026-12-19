@@ -280,6 +280,34 @@
     el.loop.checked = looping;
 
     bindControls();
+    var zipButton = document.getElementById('opic-zip-button');
+    var zipStatus = document.getElementById('opic-zip-status');
+    if (zipButton && zipStatus) {
+      zipButton.disabled = !tracks.length;
+      zipButton.addEventListener('click', async function () {
+        zipButton.disabled = true;
+        zipStatus.textContent = '전체 음원을 준비하고 있습니다…';
+        try {
+          var blob = await window.OPIcZip(data, function (done, total) {
+            zipStatus.textContent = '음원 준비 중 ' + done + ' / ' + total;
+          });
+          zipStatus.textContent = 'ZIP 파일을 저장합니다.';
+          var url = URL.createObjectURL(blob);
+          var link = document.createElement('a');
+          link.href = url;
+          link.download = 'opic-audio.zip';
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+        } catch (error) {
+          console.error('ZIP 생성 실패', error);
+          zipStatus.textContent = 'ZIP을 만들지 못했습니다. 연결을 확인하고 다시 시도해 주세요. ' + (error.message || '');
+        } finally {
+          zipButton.disabled = false;
+        }
+      });
+    }
   }
 
   document.addEventListener('DOMContentLoaded', init);

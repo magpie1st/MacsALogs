@@ -61,3 +61,10 @@
 /* 문(2026-11-24) — 암호를 넣기 전에는 머리 메뉴와 암호 창만 보인다(ls.js gate) */
 html.ls-gated body > *:not(#ls-header):not(#ls-gate):not(script) { display: none !important; }
 #ls-gate { padding-top: 1.5rem; }
+
+/* OPIc 전체 음원 메뉴 */
+.opic-zip-menu { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; margin: 1rem 0; }
+.opic-zip-menu button { min-height: 44px; padding: .6rem 1rem; font: inherit; color: var(--text); background: transparent; border: 1px solid var(--border); border-radius: 8px; cursor: pointer; }
+.opic-zip-menu button:disabled { opacity: .6; cursor: wait; }
+.opic-zip-menu button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.opic-zip-menu [role=status] { overflow-wrap: anywhere; font-size: .9rem; }
